@@ -1,0 +1,11 @@
+{
+  "name": "events-rsvp-aws",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "AWS Lambda function for event RSVP management",
+  "main": "index.js",
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.14.0",
+    "mysql2": "^3.11.0"
+  }
+}

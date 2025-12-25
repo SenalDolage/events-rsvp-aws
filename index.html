@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Event RSVP</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>RSVP for Our Events</h1>
+        <p>Please click on an event to reserve your spot.</p>
+      </div>
+
+      <div class="events-grid" id="eventsGrid">
+        <div class="loading">Loading events...</div>
+      </div>
+    </div>
+
+    <div class="modal" id="eventModal">
+      <button class="close-btn" onClick="closeModal()">X</button>
+      <div class="modal-content" id="modalContent">
+        <!-- modal is loaded here -->
+      </div>
+    </div>
+
+    <script src="utils.js"></script>
+    <script src="events.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
